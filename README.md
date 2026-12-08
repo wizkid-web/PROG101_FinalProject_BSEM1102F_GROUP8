@@ -341,8 +341,6 @@ flowchart TD
 
 Documents: Creative Commons Attribution 4.0 (CC BY 4.0). Any future software: MIT Licence. Open an issue or pull request to suggest better thresholds, translations (Krio, Mende, Temne), new alert channels or test data. **Never post real personal data.**
 
-## 11. References
+## 11. authors(GROUP 8)
+UMARO BASHIRU JALLOH
 
-Climate Risk and Early Warning Systems (CREWS) Initiative (2026) *Sierra Leone: strengthening emergency and preparedness response*. Available at: https://crews-initiative.org/wp-content/uploads/2026/04/CREWS-ASW-Sierra-Leone-2.0-Project-Document.pdf
-
-Global Facility for Disaster Reduction and Recovery (GFDRR) (2017) *Sierra Leone: rapid damage and loss assessment*. Available at: https://www.gfdrr.org/en/publication/sierra-leone-rapid-damage-and-loss-assessment
