@@ -1,8 +1,7 @@
 [Algorithm_and_Pseudocode.md](https://github.com/user-attachments/files/36013414/Algorithm_and_Pseudocode.md)[README (2).md](https://github.com/user-attachments/files/35954382/README.2.md)
 
 
-> This repository contains a **software design and algorithm development** project. No working application or source code is required by the brief.
-
+> This repository contains a **software design and algorithm development** project for FLOODWATCH SL, an early warning alert system for disaster management.
 ## 1. The problem
 
 Freetown is exposed to floods and landslides every rainy season. In August 2017 a landslide and floods in the Regent area left 1,141 people dead or missing (GFDRR, 2017). Many warnings still arrive late, inconsistently or not at all in informal settlements, because of gaps in data flow and last-mile dissemination (CREWS, 2026).
