@@ -1,10 +1,5 @@
 [Algorithm_and_Pseudocode.md](https://github.com/user-attachments/files/36013414/Algorithm_and_Pseudocode.md)[README (2).md](https://github.com/user-attachments/files/35954382/README.2.md)
-# FloodWatch SL: Community Flood and Landslide Early Warning and Response System
 
-**Course:** PROG101 Principles of Programming Logic and Design (Final Group Project, 20%)
-**Repository name:** `PROG101_FinalProject_BSEM1102_Group8`
-**Group:** GroupName | **Class:** Class
-**Examiner:** Elijah Fullah
 
 > This repository contains a **software design and algorithm development** project. No working application or source code is required by the brief.
 
