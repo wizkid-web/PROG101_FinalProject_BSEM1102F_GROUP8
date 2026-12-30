@@ -325,11 +325,11 @@ flowchart TD
 
 | Name | Student ID | Role |
 |------|-----------|------|
-| Member 1 | | Project Manager |
+| UMARO BASHIRU JALLOH | | Project Manager |
 | Member 2 | | Requirements and Problem Analyst |
 | Member 3 | | Algorithm and Pseudocode Designer |
 | Member 4 | | Flowchart Designer (draw.io) |
-| Member 5 | | GitHub and Documentation Manager |
+| UMARO BASHIRU JALLOH | | GitHub and Documentation Manager |
 
 ## 10. Licence and contributions
 
